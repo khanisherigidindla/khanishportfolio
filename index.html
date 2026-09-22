@@ -1,0 +1,1696 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes">
+    <title>KHANISH-Full Stack Engineer </title>
+    <link rel="stylesheet" href="enhanced-portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="professional-theme">
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#portfolio-world" class="nav-link">World</a></li>
+                <li class="nav-item"><a href="#intro-videos" class="nav-link">Intro</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#freelance" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="content-creation.html" class="nav-link">Content</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li class="nav-item"><a href="#thank-you" class="nav-link">Thank You</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Elements -->
+    <div class="floating-element" id="floatingCircle1"></div>
+    <div class="floating-element" id="floatingCircle2"></div>
+    <div class="floating-element" id="floatingCircle3"></div>
+
+    <!-- Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Hero Section -->
+<section id="home" class="hero section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Khanish Erigidindla</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Full Stack Engineer
+                    </p>
+                    <p class="hero-description">
+                        I'm a Software Engineer skilled in full-stack development, building complete solutions from design to deployment with expertise in frontend, backend, databases, APIs, and DevOps.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="theme-selector" style="display: none;">
+                        <span>Theme</span>
+                        <button type="button" class="theme-btn theme-blue" data-theme="blue" aria-label="Blue theme"></button>
+                        <button type="button" class="theme-btn theme-black" data-theme="black" aria-label="Black theme"></button>
+                        <button type="button" class="theme-btn theme-green" data-theme="green" aria-label="Green theme"></button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <div class="profile-img profile-animate">
+                            <img src="Mine_pic.jpeg" alt="Khanish Erigidindla" class="profile-photo">
+                        </div>
+                        <div class="social-links profile-social-links">
+                            <a href="https://www.linkedin.com/in/khanish-erigidindla-00a327328/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/khanisherigidindla" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.youtube.com/@KhanishTech" class="social-link" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+                            <a href="mailto:khanishram00@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Intro Videos Section -->
+    <section id="intro-videos" class="intro-videos section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Introduction </h2>
+                
+            </div>
+            <div class="intro-video-layout">
+                <div class="intro-video-card">
+                    <div class="video-meta">
+                        <span class="video-step-label">01 of 03</span>
+                    </div>
+                    <video id="introSequentialVideo" controls preload="metadata" class="intro-video-player" playsinline webkit-playsinline poster="Self-PIC.webp"></video>
+                    <div class="video-controls">
+                        <button type="button" class="video-nav-btn" id="prevVideoBtn" aria-label="Previous video">&#10094;</button>
+                        <button type="button" class="video-nav-btn" id="nextVideoBtn" aria-label="Next video">&#10095;</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Portfolio World -->
+    <section id="portfolio-world" class="portfolio-world section">
+        <div class="container">
+            <div class="section-header world-header">
+                <p class="world-kicker"><i class="fas fa-cube"></i> Three.js interactive portfolio world</p>
+                <h2 class="section-title">Explore Khanish's World</h2>
+                <p class="section-subtitle">Walk through a living 3D portfolio with WASD, arrow keys, touch controls, or click.</p>
+            </div>
+            <div class="world-shell">
+                <div class="world-toolbar">
+                    <span class="world-status"><span class="world-status-dot"></span><span id="worldStatus">Ready to explore</span></span>
+                    <span class="world-key-hint">WASD / arrows to move <b>E</b> to enter</span>
+                </div>
+                <div class="world-map world-canvas-wrap" id="worldMap" tabindex="0" aria-label="Interactive Three.js portfolio world">
+                    <canvas id="worldCanvas"></canvas>
+                    <div class="world-prompt" id="worldPrompt">Click the world, then use WASD to move</div>
+                </div>
+                <div class="world-controls" aria-label="Touch movement controls">
+                    <button type="button" data-world-direction="up" aria-label="Move up"><i class="fas fa-chevron-up"></i></button>
+                    <div><button type="button" data-world-direction="left" aria-label="Move left"><i class="fas fa-chevron-left"></i></button><button type="button" data-world-direction="down" aria-label="Move down"><i class="fas fa-chevron-down"></i></button><button type="button" data-world-direction="right" aria-label="Move right"><i class="fas fa-chevron-right"></i></button></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image-container">
+                    <div class="about-profile-wrap">
+                        <div class="about-profile-img">
+                            <img src="Mine_pic.jpeg" alt="Khanish Erigidindla" class="about-profile-photo">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-container">
+                    <ul class="about-bullets">
+                        <li><span class="bullet-icon"><i class="fas fa-code"></i></span><span class="bullet-text">I'm Khanish Erigidindla, a Software Engineer with hands-on experience in building complete applications from frontend to backend, including databases, APIs, and DevOps practices.</span></li>
+                        <li><span class="bullet-icon"><i class="fas fa-briefcase"></i></span><span class="bullet-text">Currently working as a Full Stack Engineer at NMK Global Incorporate, where I develop end-to-end software solutions using modern technologies and best practices.</span></li>
+                        <li><span class="bullet-icon"><i class="fas fa-layer-group"></i></span><span class="bullet-text">I specialize in the full development lifecycle — from initial database design and backend architecture to responsive frontend interfaces and production deployment.</span></li>
+                        <li><span class="bullet-icon"><i class="fas fa-cloud"></i></span><span class="bullet-text">With strong expertise in AWS services, containerization, and CI/CD pipelines, I ensure applications are scalable, secure, and highly available.</span></li>
+                    <li><span class="bullet-icon"><i class="fas fa-pen-nib"></i></span><span class="bullet-text">My focus is on writing clean, maintainable code and delivering efficient solutions that solve real-world business problems.</span></li>
+                    <li><span class="bullet-icon"><i class="fas fa-brain"></i></span><span class="bullet-text">I also have expertise in AI/ML, LLMs, Generative AI, and Agentic AI, building intelligent applications that solve complex problems and automate tasks.</span></li>
+                    </ul>
+
+    <div class="about-actions" style="text-align: center;">
+                        <a href="Khanish_Resume.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+     <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            <div class="experience-grid">
+                <article class="experience-item" data-role="NMK Global Incorporate">
+                    <h3 class="experience-title">Full Stack Engineer</h3>
+                    <p class="experience-company">NMK Global Incorporate <span class="experience-dates">July 2026 – Present</span></p>
+                    <p class="experience-summary">Working as a Full Stack Engineer, building complete applications from frontend to backend, including databases, APIs, and DevOps practices.</p>
+                    <button class="btn btn-secondary view-more-btn" onclick="openExperienceModal('nmk-software-engineer')">View Details</button>
+                </article>
+
+                <article class="experience-item" data-role="Koundinyasa Technology">
+                    <h3 class="experience-title">Software Intern</h3>
+                    <p class="experience-company">Koundinyasa Technology <span class="experience-dates">Feb 2026 – May 2026</span></p>
+                    <p class="experience-summary">Gained practical experience in software development, backend systems, and database design.</p>
+                    <button class="btn btn-secondary view-more-btn" onclick="openExperienceModal('software-trainee')">View Details</button>
+                </article>
+
+                <article class="experience-item" data-role="Brain-O-Vision">
+                    <h3 class="experience-title">MERN Stack Intern</h3>
+                    <p class="experience-company">Brain-O-Vision <span class="experience-dates">Dec 23, 2024 – Apr 12, 2025</span></p>
+                    <p class="experience-summary">Worked as a MERN Stack Developer with MongoDB, Express.js, React, and Node.js.</p>
+                    <button class="btn btn-secondary view-more-btn" onclick="openExperienceModal('mern-internship')">View Details</button>
+                </article>
+
+                <article class="experience-item" data-role="Codsoft">
+                    <h3 class="experience-title">Web Development Intern</h3>
+                    <p class="experience-company">Codsoft <span class="experience-dates">Aug 25, 2024 – Sep 25, 2024</span></p>
+                    <p class="experience-summary">Gained hands-on experience in web development technologies and project implementation.</p>
+                    <button class="btn btn-secondary view-more-btn" onclick="openExperienceModal('web-development-intern')">View Details</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+<!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">My technical expertise across domains</p>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category" id="languages-category">
+                    <h3 class="category-title">Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="python.png" alt="Python" class="skill-icon">
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="java.png" alt="Java" class="skill-icon">
+                            <span class="skill-name">Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="java-script.png" alt="JavaScript" class="skill-icon">
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="typescript.png" alt="TypeScript" class="skill-icon">
+                            <span class="skill-name">TypeScript</span>
+                        </div>
+                        <!-- Removed Dart, Solidity, MySQL from Languages per request -->
+                    </div>
+                </div>
+                <div class="skill-category" id="frontend-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="html.jpg" alt="HTML" class="skill-icon">
+                            <span class="skill-name">HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/css3.svg" alt="CSS" class="skill-icon">
+                            <span class="skill-name">CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="java-script.png" alt="JavaScript" class="skill-icon">
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/react.svg" alt="React" class="skill-icon">
+                            <span class="skill-name">React</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="typescript.png" alt="TypeScript" class="skill-icon">
+                            <span class="skill-name">TypeScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/nextdotjs.svg" alt="Next.js" class="skill-icon">
+                            <span class="skill-name">Next.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/vite.svg" alt="Vite" class="skill-icon">
+                            <span class="skill-name">Vite</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/tailwindcss.svg" alt="Tailwind CSS" class="skill-icon">
+                            <span class="skill-name">Tailwind CSS</span>
+                        </div>
+                       
+                       
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/flutter.svg" alt="Flutter" class="skill-icon">
+                            <span class="skill-name">Flutter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" id="backend-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="python.png" alt="Python" class="skill-icon">
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="java.png" alt="Java" class="skill-icon">
+                            <span class="skill-name">Java</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="node-js.png" alt="Node.js" class="skill-icon">
+                            <span class="skill-name">Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/express.svg" alt="Express.js" class="skill-icon">
+                            <span class="skill-name">Express.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/springboot.svg" alt="Spring Boot" class="skill-icon">
+                            <span class="skill-name">Spring Boot</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/nestjs.svg" alt="NestJS" class="skill-icon">
+                            <span class="skill-name">NestJS</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="flask.png" alt="Flask" class="skill-icon">
+                            <span class="skill-name">Flask</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/fastapi.svg" alt="FastAPI" class="skill-icon">
+                            <span class="skill-name">FastAPI</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="django.jpg" alt="Django" class="skill-icon">
+                            <span class="skill-name">Django</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" id="database-category">
+                    <h3 class="category-title">Database</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="mysql.png" alt="MySQL" class="skill-icon">
+                            <span class="skill-name">MySQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="postgre.png" alt="PostgreSQL" class="skill-icon">
+                            <span class="skill-name">PostgreSQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="mongodb.png" alt="MongoDB" class="skill-icon">
+                            <span class="skill-name">MongoDB</span>
+                        </div>
+                      
+                    </div>
+                </div>
+                <div class="skill-category" id="ai-ml-category">
+                    <h3 class="category-title">AI / ML</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/google.svg" alt="Gemini API" class="skill-icon">
+                            <span class="skill-name">Gemini API</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/openai.svg" alt="OpenAI" class="skill-icon">
+                            <span class="skill-name">OpenAI</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="/images/icons/langchain.svg" alt="LangChain" class="skill-icon">
+                            <span class="skill-name">LangChain</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="/images/icons/groq.svg" alt="Groq" class="skill-icon">
+                            <span class="skill-name">Groq</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="/images/icons/phidata.svg" alt="Phidata" class="skill-icon">
+                            <span class="skill-name">Phidata</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/google.svg" alt="Google Gen AI" class="skill-icon">
+                            <span class="skill-name">Google Gen AI</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                  <!---
+                <div class="skill-category" id="blockchain-category">
+                    <h3 class="category-title">Blockchain</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/ethereum.svg" alt="Solidity" class="skill-icon">
+                            <span class="skill-name">Solidity</span>
+                        </div>
+
+                       
+                        <div class="skill-item">
+                            <img src="/images/icons/hardhat.svg" alt="Hardhat" class="skill-icon">
+                            <span class="skill-name">Hardhat</span>
+                        </div>
+
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/binance.svg" alt="BEP-20" class="skill-icon">
+                            <span class="skill-name">BEP-20</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="/images/icons/elliptic.svg" alt="Elliptic" class="skill-icon">
+                            <span class="skill-name">Elliptic (ECDSA)</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="/images/icons/cryptojs.svg" alt="crypto-js" class="skill-icon">
+                            <span class="skill-name">crypto-js</span>
+                        </div>
+                    </div>
+                </div>
+            -->
+                <div class="skill-category" id="tools-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <img src="vscode.png" alt="VSCode" class="skill-icon">
+                            <span class="skill-name">VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/git.svg" alt="Git" class="skill-icon">
+                            <span class="skill-name">Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="github.png" alt="GitHub" class="skill-icon">
+                            <span class="skill-name">GitHub</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/docker.svg" alt="Docker" class="skill-icon">
+                            <span class="skill-name">Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="vercel.webp" alt="Vercel" class="skill-icon">
+                            <span class="skill-name">Vercel</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="postman.png" alt="Postman" class="skill-icon">
+                            <span class="skill-name">Postman</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="eclipse.png" alt="Eclipse" class="skill-icon">
+                            <span class="skill-name">Eclipse</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="jupyter.png" alt="Jupyter" class="skill-icon">
+                            <span class="skill-name">Jupyter</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/apachemaven.svg" alt="Maven" class="skill-icon">
+                            <span class="skill-name">Maven</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/pnpm.svg" alt="PNPM" class="skill-icon">
+                            <span class="skill-name">PNPM</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/eslint.svg" alt="ESLint" class="skill-icon">
+                            <span class="skill-name">ESLint</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+   
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"> Projects</h2>
+                <p class="section-subtitle">Some of my recent work</p>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+
+            <div class="projects-grid">
+                <!-- PROJECT 1: Jarvis AI (HIGHEST PRIORITY) -->
+                <div class="project-card featured" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Jarvis AI Voice Assistant">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project1')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Jarvis_AI_Agent" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Jarvis AI - Voice Assistant</h3>
+                        <p class="project-description">Voice AI Desktop Assistant with Gemini API, real-time audio, web search, screen control, and system automation</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyQt6</span>
+                            <span class="tech-tag">Gemini API</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">PyAutoGUI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: CRM NexusCRM -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600" alt="NexusCRM">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project2')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Customer_Relationship_Management" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">NexusCRM - CRM System</h3>
+                        <p class="project-description">Full-stack CRM with React, TypeScript, Node.js, MongoDB, authentication, payments & analytics</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: Ecommerce Java FullStack -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=600" alt="E-commerce Java FullStack">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project3')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Ecommerce-Java-FullStack" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-commerce (Java FullStack)</h3>
+                        <p class="project-description">Full-stack e-commerce with React, Java Spring Boot, MySQL, JWT authentication & security</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">Maven</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: PAYO QR Payment -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="/images/payo.svg" alt="PAYO QR Payment System">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project4')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/PAYo--" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">PAYO - QR Payment System</h3>
+                        <p class="project-description">Mobile payment system with Flutter, NestJS, PostgreSQL, and BEP-20 blockchain integration</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">NestJS</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Solidity</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 5: Student Management System -->
+                <div class="project-card" data-category="backend fullstack">
+                    <div class="project-image">
+                        <img src="studentmanagement.jpg" alt="Student Management System">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project5')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Student_Management_System" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Student Management System</h3>
+                        <p class="project-description">Full-stack with Python, Flask, MongoDB, JWT authentication & responsive UI</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 6: Online Grocery Store -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="grocery-store.jpg" alt="Online Grocery Store">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project6')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/grocery-store" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Online Grocery Store</h3>
+                        <p class="project-description">React 19, Vite, Tailwind CSS, Axios, Zustand state management grocery platform</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React 19</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Zustand</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 7: Financial Advice AI -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/4386366/pexels-photo-4386366.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Financial Advice AI Agent">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project7')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Financial_Advice_AI_Agent" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Financial Advice AI Agent</h3>
+                        <p class="project-description">AI agent with Phidata, OpenAI, Groq, yfinance, FastAPI for financial analysis</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Phidata</span>
+                            <span class="tech-tag">OpenAI</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">yfinance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 8: AI Agent From Scratch -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=600" alt="AI Agent From Scratch">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project8')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/AI_Agent_From_Scratch" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">AI Agent (From Scratch)</h3>
+                        <p class="project-description">Built an AI agent from ground up using Python, exploring agent architectures</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 9: Blockchain Creation -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="/images/blockchain.svg" alt="Blockchain Creation">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project9')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Blockchain_Creation" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Blockchain Creation</h3>
+                        <p class="project-description">Cryptocurrency blockchain with Node.js, crypto-js, and ECDSA cryptography</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">crypto-js</span>
+                            <span class="tech-tag">Elliptic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 10: Alexa-OpenAI / Jarvis Tutorial -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Alexa OpenAI Jarvis">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project10')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Alexa_OpenAI" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Alexa-OpenAI / Jarvis (Tutorial)</h3>
+                        <p class="project-description">Voice assistant with OpenAI, LangChain, ElevenLabs, and web integration</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">OpenAI</span>
+                            <span class="tech-tag">ElevenLabs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 11: production_backend -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Production Backend">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project11')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Production_Backend" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Production Backend</h3>
+                        <p class="project-description">Node.js Express backend with MongoDB, JWT auth, bcrypt, and dotenv configuration</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 12: todolist Base44 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="todolist.jpg" alt="Base44 Todo List">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project12')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Base44_TodoList" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">todolist (Base44)</h3>
+                        <p class="project-description">Feature-rich todo app with React 18, Radix UI, Framer Motion, Three.js, charts & PDF export</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React 18</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Radix UI</span>
+                            <span class="tech-tag">Framer Motion</span>
+                            <span class="tech-tag">Three.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 13: Portfolio Website -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="/images/portfolio.svg" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project13')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Portfolio" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">Personal portfolio built with React, TypeScript, Vite, Tailwind CSS & deployed on Vercel</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Vite</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 14: Task Management System -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Task Management System">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project14')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Task_management_system-" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Task Management System</h3>
+                        <p class="project-description">Full-stack task management application with MERN stack</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 15: QR Code Generator -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="qrcode.png" alt="QR Code Generator">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project15')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/QRCode-generator" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">QR Code Generator</h3>
+                        <p class="project-description">Full-featured QR code generation API with Node.js, Express & MongoDB</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 16: invoice-system -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Invoice System">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project16')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Invoice_Generation" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Invoice System</h3>
+                        <p class="project-description">Simple invoicing application built with vanilla HTML, CSS & JavaScript</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 17: React Projects/myapp -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=600" alt="React App">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project17')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/React_Projects" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">React Projects App</h3>
+                        <p class="project-description">React 19 application built with Vite for rapid development</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React 19</span>
+                            <span class="tech-tag">Vite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 18: Quiz Management System -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="/images/quiz.svg" alt="Quiz Management System">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openModal('project18')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="https://github.com/khanisherigidindla/Quiz_Management_System" class="project-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Quiz Management System</h3>
+                        <p class="project-description">Comprehensive quiz platform with Python Flask backend and MySQL database</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   
+<!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"> Education Journey</h2>
+                <p class="section-subtitle">My academic foundation and continuous learning path</p>
+            </div>
+
+    <div class="edu-journey-grid">
+                <!-- Education Item 1: Python Full-Stack Course -->
+                <div class="edu-journey-card">
+                    <div class="edu-card-top">
+                        <div class="edu-card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <span class="edu-card-year">2025</span>
+                    </div>
+                    <h3 class="edu-card-title">Python Full-Stack Course</h3>
+                    <p class="edu-card-institution">VCube Software Solutions</p>
+                    <div class="edu-card-tags">
+                        <span class="edu-tag">Python</span>
+                        <span class="edu-tag">Django</span>
+                        <span class="edu-tag">MySQL</span>
+                        <span class="edu-tag">React</span>
+                    </div>
+                </div>
+
+                <!-- Education Item 2: B.Tech -->
+                <div class="edu-journey-card featured">
+                    <div class="edu-card-top">
+                        <div class="edu-card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="edu-card-year">2021-25</span>
+                    </div>
+                    <h3 class="edu-card-title">B.Tech in CSE</h3>
+                    <p class="edu-card-institution">Sree Venkateswara College · 80%</p>
+                    <div class="edu-card-tags">
+                        <span class="edu-tag">Full Stack</span>
+                        <span class="edu-tag">DSA</span>
+                        <span class="edu-tag">ML</span>
+                    </div>
+                </div>
+
+                <!-- Education Item 3: Intermediate -->
+                <div class="edu-journey-card">
+                    <div class="edu-card-top">
+                        <div class="edu-card-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <span class="edu-card-year">2019-21</span>
+                    </div>
+                    <h3 class="edu-card-title">Intermediate (XII)</h3>
+                    <p class="edu-card-institution">Narayana Junior College · 89%</p>
+                    <div class="edu-card-tags">
+                        <span class="edu-tag">Maths</span>
+                        <span class="edu-tag">Physics</span>
+                        <span class="edu-tag">CS</span>
+                    </div>
+                </div>
+
+                <!-- Education Item 4: Secondary School -->
+                <div class="edu-journey-card">
+                    <div class="edu-card-top">
+                        <div class="edu-card-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <span class="edu-card-year">2018-19</span>
+                    </div>
+                    <h3 class="edu-card-title">Secondary School (X)</h3>
+                    <p class="edu-card-institution">Krishnaveni Talent School · CGPA 9.5</p>
+                    <div class="edu-card-tags">
+                        <span class="edu-tag">Science</span>
+                        <span class="edu-tag">Maths</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+<section id="certifications" class="certifications-section section">
+        <!-- Blue Particle Background Pattern -->
+        <div class="cert-bg-pattern"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+                <p class="section-subtitle">My professional achievements</p>
+            </div>
+            
+         
+            
+            <!-- Orbit Grid - 3x3 Staggered Layout -->
+
+                <div class="cert-orbit-grid">
+                <div class="cert-card orbit-1" data-cert="1">
+                <div class="cert-icon">
+                <img src="backendicon.png" alt="Backend Developer " class="cert-tech-icon">
+        </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Software Intern</h3>
+                        <p class="cert-issuer">Koundinyasatech  Tech Pvt ltd  </p>
+                        <p class="cert-date">2026</p>
+                    </div>
+                </div>
+                
+
+                <div class="cert-card orbit-0" data-cert="0">
+        <div class="cert-icon">
+            <img src="python.png" alt="Python" class="cert-tech-icon">
+        </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Python Full Stack Development</h3>
+                        <p class="cert-issuer">VCUBE Solutions</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                
+                <div class="cert-card orbit-3" data-cert="3">
+        <div class="cert-icon">
+            <img src="html.png" alt="Web Dev" class="cert-tech-icon">
+        </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Web Developer Intern</h3>
+                        <p class="cert-issuer">CODSOFT</p>
+                        <p class="cert-date">2023</p>
+                        
+                    </div>
+                
+                </div> 
+                <div class="cert-card orbit-4" data-cert="4">
+                    <div class="cert-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Cloud Computing</h3>
+                        <p class="cert-issuer">NTPEL</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card orbit-5" data-cert="5">
+        <div class="cert-icon">
+            <img src="aws.png" alt="AWS DevOps" class="cert-tech-icon">
+        </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Devops with AWS Cloud Workshop</h3>
+                        <p class="cert-issuer">SVCN</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card orbit-6" data-cert="6">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">AI Workshop</h3>
+                        <p class="cert-issuer">BE10X</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card orbit-7" data-cert="7">
+        <div class="cert-icon">
+            <img src="java.png" alt="Java" class="cert-tech-icon">
+        </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Java Certification</h3>
+                        <p class="cert-issuer">Scaler</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card orbit-8" data-cert="8">
+                    <div class="cert-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">MERN Stack Internship</h3>
+                        <p class="cert-issuer">Brain-O-Vision</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+                
+                <div class="cert-card orbit-9" data-cert="9">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Deep Learning Certifications</h3>
+                        <p class="cert-issuer">NTPEL</p>
+                        <p class="cert-date">2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Creation Section -->
+    <section id="content-creation" class="content-creation section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Content Creation</h2>
+                <p class="section-subtitle">Teaching, creating, and sharing knowledge</p>
+            </div>
+            <div class="cc-section-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
+                <div class="cc-section-card" style="background: white; border-radius: 16px; padding: 40px 30px; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); border-top: 4px solid #ff0000; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; color: #ff0000; margin-bottom: 20px;"><i class="fab fa-youtube"></i></div>
+                    <h3 style="font-size: 1.3rem; font-weight: 700; color: #111827; margin-bottom: 15px;">YouTube</h3>
+                    <p style="color: #6b7280; margin-bottom: 20px; line-height: 1.6;">Tech tutorials, career guidance videos, and software development content for beginners.</p>
+                    <a href="https://www.youtube.com/@KhanishTech" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; color: white; background: linear-gradient(135deg, #ff0000 0%, #cc0000 100%); transition: all 0.3s ease;">
+                        <i class="fab fa-youtube"></i> Subscribe
+                    </a>
+                </div>
+                <div class="cc-section-card" style="background: white; border-radius: 16px; padding: 40px 30px; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); border-top: 4px solid #0077b5; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; color: #0077b5; margin-bottom: 20px;"><i class="fab fa-linkedin"></i></div>
+                    <h3 style="font-size: 1.3rem; font-weight: 700; color: #111827; margin-bottom: 15px;">LinkedIn</h3>
+                    <p style="color: #6b7280; margin-bottom: 20px; line-height: 1.6;">Daily tech posts, job updates, career tips, and professional networking content.</p>
+                    <a href="https://www.linkedin.com/in/khanish-erigidindla-00a327328/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; color: white; background: linear-gradient(135deg, #0077b5 0%, #005c8a 100%); transition: all 0.3s ease;">
+                        <i class="fab fa-linkedin"></i> Follow
+                    </a>
+                </div>
+                <div class="cc-section-card" style="background: white; border-radius: 16px; padding: 40px 30px; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); border-top: 4px solid #e4405f; transition: all 0.3s ease;">
+                    <div style="font-size: 3rem; color: #e4405f; margin-bottom: 20px;"><i class="fab fa-instagram"></i></div>
+                    <h3 style="font-size: 1.3rem; font-weight: 700; color: #111827; margin-bottom: 15px;">Instagram</h3>
+                    <p style="color: #6b7280; margin-bottom: 20px; line-height: 1.6;">Behind-the-scenes content, quick tech tips, and daily life as a software engineer.</p>
+                    <a href="https://www.instagram.com/khanish_ram/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; color: white; background: linear-gradient(135deg, #e4405f 0%, #c13584 100%); transition: all 0.3s ease;">
+                        <i class="fab fa-instagram"></i> Follow
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Achievements</h2>
+                <p class="section-subtitle">Milestones from technical competitions</p>
+            </div>
+            <div class="achievements-grid">
+                <button class="achievement-card" type="button" data-achievement="winner">
+                    <span class="achievement-icon"><i class="fas fa-trophy"></i></span>
+                    <span class="achievement-label">College Coding Winner</span>
+                    <span class="achievement-title">Coding Competition</span>
+                    <span class="achievement-hint">Click to expand</span>
+                </button>
+                <button class="achievement-card" type="button" data-achievement="runner-up">
+                    <span class="achievement-icon"><i class="fas fa-users"></i></span>
+                    <span class="achievement-label">Runner-Up</span>
+                    <span class="achievement-title">Coding Competition at Another College</span>
+                    <span class="achievement-hint">Click to expand</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Hobbies Section -->
+     <!--
+    <section id="hobbies" class="hobbies-section section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hobbies & Interests</h2>
+                <p class="section-subtitle">Activities that fuel my passion and skills</p>
+            </div>
+            <div class="hobbies-grid">
+                <div class="hobby-category" data-category="technology">
+                    <div class="category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Technology & Digital</h3>
+                    </div>
+                    <ul>
+                        <li>Coding projects</li>
+                        <li>Building IoT devices</li>
+                        <li>Web development</li>
+                        <li>Contributing to open-source</li>
+                        <li>Maintaining a tech blog</li>
+                    </ul>
+                </div>
+                <div class="hobby-category" data-category="creativity">
+                    <div class="category-header">
+                        <i class="fas fa-camera-retro"></i>
+                        <h3>Creativity & Media</h3>
+                    </div>
+                    <ul>
+                        <li>Photography (attention to detail)</li>
+                        <li>Blogging (communication)</li>
+                        <li>Graphic design</li>
+                        <li>Video editing</li>
+                        <li>Producing a podcast</li>
+                    </ul>
+                </div>
+                <div class="hobby-category" data-category="leadership">
+                    <div class="category-header">
+                        <i class="fas fa-users"></i>
+                        <h3>Leadership & Teamwork</h3>
+                    </div>
+                    <ul>
+                        <li>Coaching sports teams</li>
+                        <li>Organizing events</li>
+                        <li>Volunteering for non-profit roles</li>
+                        <li>Leading community projects</li>
+                    </ul>
+                </div>
+                <div class="hobby-category" data-category="learning">
+                    <div class="category-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Continuous Learning</h3>
+                    </div>
+                    <ul>
+                        <li>Engaging in online courses</li>
+                        <li>Participating in hackathons</li>
+                        <li>Learning through Projects</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+-->
+
+    <!-- Freelance Services Section -->
+    <section id="freelance" class="freelance section">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 50px;">
+                <h2 class="section-title">Freelance Services</h2>
+                <p class="section-subtitle">Professional web development for your business</p>
+                <button class="freelance-contact-btn" type="button" onclick="openServiceModal('Freelance Services')">
+                    <i class="fas fa-comments"></i> Contact for Freelancing Services
+                </button>
+            </div>
+            <div class="freelance-grid">
+                <!-- Web Development Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p class="service-description">Full-stack websites & web apps with modern technologies</p>
+                    <ul>
+                        <li>React/Next.js Frontend</li>
+                        <li>Node.js/Python Backend</li>
+                        <li>Database Design & API</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Apps Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile Apps</h3>
+                    <p class="service-description">Native & cross-platform mobile solutions</p>
+                    <ul>
+                        <li>React Native Apps</li>
+                        <li>Flutter Development</li>
+                        <li>Push Notifications</li>
+                        <li>App Store Deployment</li>
+                    </ul>
+                </div>
+
+                <!-- Backend APIs Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>Backend APIs</h3>
+                    <p class="service-description">Scalable, secure backend solutions</p>
+                    <ul>
+                        <li>REST & GraphQL APIs</li>
+                        <li>Node.js/Express</li>
+                        <li>Python/Django/Flask</li>
+                        <li>Database Optimization</li>
+                    </ul>
+                </div>
+
+                <!-- Full Stack Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Full Stack Projects</h3>
+                    <p class="service-description">Complete end-to-end development solutions</p>
+                    <ul>
+                        <li>Frontend + Backend Development</li>
+                        <li>Database Architecture</li>
+                        <li>Web & Mobile Apps</li>
+                        <li>Deployment & Maintenance</li>
+                    </ul>
+                </div>
+
+                <!-- Database Projects Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-database"></i></div>
+                    <h3>Database Projects</h3>
+                    <p class="service-description">Expert database design & optimization</p>
+                    <ul>
+                        <li>SQL & NoSQL Databases</li>
+                        <li>Database Design & Schema</li>
+                        <li>Performance Optimization</li>
+                        <li>Data Migration & Backup</li>
+                    </ul>
+                </div>
+
+                <!-- Deployment Projects Card -->
+                <div class="freelance-card">
+                    <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Deployment Projects</h3>
+                    <p class="service-description">Seamless deployment & infrastructure setup</p>
+                    <ul>
+                        <li>Cloud Deployment (AWS, Azure)</li>
+                        <li>Docker & Containerization</li>
+                        <li>CI/CD Pipelines</li>
+                        <li>Server Configuration & Security</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Freelance Inquiry Section -->
+    <section id="freelance-inquiry" class="freelance-inquiry-section" style="display: none;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Start a Project</h2>
+                <p class="section-subtitle">Tell us about your project</p>
+            </div>
+            <div class="freelance-inquiry-card">
+                <button onclick="hideFreelanceInquiry()" class="inquiry-close-btn" aria-label="Close">&times;</button>
+                <form action="mailto:khanishram00@gmail.com" method="POST" enctype="text/plain" class="inquiry-form">
+                    <div class="inquiry-field">
+                        <label for="title">Project Title *</label>
+                        <input type="text" id="title" name="title" placeholder="e.g. E-commerce App" required>
+                    </div>
+
+                    <div class="inquiry-field">
+                        <label for="description">Project Description *</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Describe your project requirements..." required></textarea>
+                    </div>
+
+                    <div class="inquiry-field">
+                        <label for="stack">Preferred Tech Stack</label>
+                        <input type="text" id="stack" name="stack" placeholder="e.g. MERN, Python/Flask">
+                    </div>
+
+                    <div class="inquiry-grid">
+                        <div class="inquiry-field">
+                            <label for="duration">Project Duration</label>
+                            <select id="duration" name="duration">
+                                <option value="1-month">Under 1 Month</option>
+                                <option value="1-3-months">1-3 Months</option>
+                                <option value="long-term">Long Term</option>
+                            </select>
+                        </div>
+                        <div class="inquiry-field">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select Range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k+">$50,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="inquiry-grid">
+                        <div class="inquiry-field">
+                            <label for="priority">Priority Level</label>
+                            <select id="priority" name="priority">
+                                <option value="low">Low Priority</option>
+                                <option value="medium">Medium Priority</option>
+                                <option value="high">High Priority</option>
+                                <option value="urgent">Urgent</option>
+                            </select>
+                        </div>
+                        <div class="inquiry-field">
+                            <label for="deadline">Preferred Deadline</label>
+                            <input type="date" id="deadline" name="deadline">
+                        </div>
+                    </div>
+
+                    <div class="inquiry-field">
+                        <label for="requirements">Specific Requirements</label>
+                        <textarea id="requirements" name="requirements" rows="3" placeholder="Any specific features or requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Modal Form -->
+    <div id="serviceModal" class="service-modal" style="display: none;">
+        <div class="service-modal-card">
+            <button id="closeServiceModal" class="service-close" title="Close">&times;</button>
+            <h2 id="serviceModalTitle">Freelance Services</h2>
+            <p id="serviceModalSubtitle">Hi, I’m your project assistant. Share whatever you know and skip anything you are not ready to answer.</p>
+            
+            <form class="service-form" id="serviceForm">
+                <!-- Service Type (Hidden field) -->
+                <input type="hidden" id="serviceType" name="serviceType" value="">
+
+                <!-- Company and Contact Info -->
+                <div class="service-form-field">
+                        <label for="clientName">Full Name <span class="optional-label">(optional)</span></label>
+                        <input type="text" id="clientName" name="name" placeholder="Full Name">
+                </div>
+
+                <div class="service-form-field">
+                    <label for="clientPhone">Phone <span class="optional-label">(optional)</span></label>
+                    <input type="tel" id="clientPhone" name="phone" placeholder="+91 XXXXX XXXXX">
+                </div>
+
+                <!-- Company and Project Type -->
+                <div class="service-form-grid">
+                    <div>
+                        <label for="clientCompany">Company/Organization</label>
+                        <input type="text" id="clientCompany" name="company" placeholder="Company Name">
+                    </div>
+                    <div>
+                        <label for="projectType">Project Type <span class="optional-label">(optional)</span></label>
+                        <select id="projectType" name="projectType">
+                            <option value="">Select Project Type</option>
+                            <option value="web-app">Web Application</option>
+                            <option value="mobile-app">Mobile Application</option>
+                            <option value="e-commerce">E-commerce Platform</option>
+                            <option value="api-backend">API/Backend Service</option>
+                            <option value="full-stack">Full-Stack Solution</option>
+                            <option value="consulting">Technical Consulting</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Project Title and Tech Stack -->
+                <div class="service-form-grid">
+                    <div>
+                        <label for="serviceProjectTitle">Project Title <span class="optional-label">(optional)</span></label>
+                        <input type="text" id="serviceProjectTitle" name="title" placeholder="e.g. E-commerce App">
+                    </div>
+                    <div>
+                        <label for="serviceTechStack">Required Tech Stack <span class="optional-label">(optional)</span></label>
+                        <input type="text" id="serviceTechStack" name="stack" placeholder="e.g. MERN, Python/Flask">
+                    </div>
+                </div>
+
+                <!-- Project Description -->
+                <div class="service-form-field">
+                    <label for="serviceProjectDescription">Project Description <span class="optional-label">(optional)</span></label>
+                    <textarea id="serviceProjectDescription" name="description" rows="5" placeholder="Tell me about your idea, goals, or problem to solve..."></textarea>
+                </div>
+
+                <!-- Timeline, Budget, and Priority -->
+                <div class="service-form-grid-3">
+                    <div>
+                        <label for="serviceDuration">Expected Duration <span class="optional-label">(optional)</span></label>
+                        <select id="serviceDuration" name="duration">
+                            <option value="">Select Timeline</option>
+                            <option value="under-1-month">Under 1 Month</option>
+                            <option value="1-3-months">1-3 Months</option>
+                            <option value="3-6-months">3-6 Months</option>
+                            <option value="long-term">Long Term</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="budgetCurrency">Currency <span class="optional-label">(optional)</span></label>
+                        <select id="budgetCurrency" name="currency">
+                            <option value="USD">USD ($)</option>
+                            <option value="INR">INR (₹)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="serviceBudget">Budget Range <span class="optional-label">(optional)</span></label>
+                        <select id="serviceBudget" name="budget">
+                            <option value="">Select Range</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Specific Requirements -->
+                <div class="service-form-field">
+                    <label for="serviceRequirements">Features / Deliverables <span class="optional-label">(optional)</span></label>
+                    <textarea id="serviceRequirements" name="requirements" rows="3" placeholder="Any specific features, integrations, or technical requirements..."></textarea>
+                </div>
+
+                <!-- Deadline Date -->
+                <div class="service-form-field">
+                    <label for="projectDeadline">Preferred Deadline <span class="optional-label">(optional)</span></label>
+                    <input type="date" id="projectDeadline" name="deadline">
+                </div>
+
+                <!-- File Upload -->
+                <div class="service-form-field">
+                    <label for="projectFiles">Attach Files (Design, Documents, Wireframes, etc.)</label>
+                    <input type="file" id="projectFiles" name="files" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.gif,.psd,.figma,.zip">
+                    <small>Supported: PDF, DOC, XLS, JPG, PNG, PSD, ZIP (Max 20MB total)</small>
+                </div>
+
+                <!-- Additional Notes -->
+                <div class="service-form-field">
+                    <label for="serviceAdditionalNotes">Additional Notes</label>
+                    <textarea id="serviceAdditionalNotes" name="additionalNotes" rows="3" placeholder="Any other details, questions, or information you'd like to share..."></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="service-form-actions">
+                    <button type="reset" id="resetServiceFormBtn" class="form-reset-btn">Clear</button>
+                    <button type="submit" class="btn btn-primary submit-btn">Submit Inquiry</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>khanishram00@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Hyderabad, India</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader"></span>
+                    </button>
+                </form>
+                <!-- Success Message (Hidden by default) -->
+                <div id="contactSuccessMessage" class="contact-success-message" style="display: none;">
+                    <div class="success-content">
+                        <button type="button" class="success-close-btn" onclick="closeSuccessMessage()">&times;</button>
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>
+                            Thank you for reaching out! Your message has been received successfully.
+                        </p>
+                        <p class="highlight">
+                            <strong>I will get back to you within 2 days.</strong>
+                        </p>
+                        <p>
+                            Please keep an eye on your email: <span id="confirmEmail"></span>
+                        </p>
+                        <button type="button" class="close-popup-btn" onclick="closeSuccessMessage()">
+                            OK, Got It
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+    <!-- Professional Thank You Section -->
+    <section id="thank-you" class="thank-you-section">
+        <div class="container">
+            <h2 style="font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1.5rem; color: #60d9fa; font-weight: 700; line-height: 1.2;">
+                Thank You for Visiting!
+            </h2>
+            <p style="font-size: clamp(1rem, 2vw, 1.2rem); color: #b0b0b0; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                I appreciate your time exploring my portfolio. Feel free to connect with me for any opportunities, collaborations, or discussions!
+            </p>
+            
+            <img id="thank-you-image" src="thank-you.png" 
+                 alt="Thank You Illustration - Portfolio" 
+                 style="max-width: 450px; width: 100%; height: 350px; object-fit: cover; border-radius: 25px; box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4); border: 5px solid #60d9fa; transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); display: block; margin: 0 auto;">
+            
+            <p style="margin-top: 2.5rem; font-size: clamp(1rem, 2.5vw, 1.3rem); font-weight: 600; color: #60d9fa; font-style: italic;">
+                — Khanish Erigidindla
+            </p>
+        </div>
+    </section>
+<!---->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+            <div class="footer-text">
+                <p>&copy; 2026 Khanish Erigidindla. All rights reserved.</p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/khanish-erigidindla-00a327328/" class="social-link" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/khanisherigidindla" class="social-link" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/khanish_ram/" class="social-link" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Experience Detail Modal -->
+    <div class="modal" id="experienceModal">
+        <div class="modal-content experience-modal-content">
+            <span class="modal-close" onclick="closeExperienceModal()">&times;</span>
+            <div class="modal-body" id="experienceModalBody">
+                <!-- Experience modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+<!-- Project Modals -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
+

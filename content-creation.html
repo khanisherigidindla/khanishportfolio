@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Creation | Khanish</title>
+    <link rel="stylesheet" href="enhanced-portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+            font-family: 'Inter', sans-serif;
+        }
+        .cc-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        .cc-nav-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cc-nav-back {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        .cc-nav-back:hover {
+            color: #1d4ed8;
+            transform: translateX(-3px);
+        }
+        .cc-hero {
+            padding: 160px 0 80px;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .cc-nav-inner {
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+            .cc-nav-inner > span {
+                font-size: 1rem !important;
+            }
+            .cc-hero {
+                padding: 120px 0 60px;
+            }
+        }
+        .cc-hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+        .cc-hero p {
+            font-size: 1.2rem;
+            color: #6b7280;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+        .cc-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        .cc-stat {
+            text-align: center;
+        }
+        .cc-stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #2563eb;
+        }
+        .cc-stat-label {
+            color: #6b7280;
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+        .cc-platforms {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .cc-platform-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #2563eb;
+            transition: all 0.3s ease;
+        }
+        .cc-platform-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+        }
+        .cc-platform-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .cc-platform-card h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 15px;
+        }
+        .cc-platform-card p {
+            color: #6b7280;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .cc-platform-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            transition: all 0.3s ease;
+        }
+        .cc-platform-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+        }
+        .cc-content {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 40px 20px;
+        }
+        .cc-content h2 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            color: #111827;
+            margin-bottom: 40px;
+        }
+        .cc-content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .cc-content-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        .cc-content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.12);
+        }
+        .cc-content-card i {
+            font-size: 2rem;
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+        .cc-content-card h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+        .cc-content-card p {
+            color: #6b7280;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .cc-footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #cbd5e1;
+        }
+        .cc-footer a {
+            color: #60d9fa;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .cc-nav-inner {
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+            .cc-nav-inner > span {
+                font-size: 1rem !important;
+            }
+            .cc-hero {
+                padding: 120px 0 60px;
+            }
+            .cc-stats {
+                gap: 30px;
+            }
+            .cc-hero h1 {
+                font-size: 2rem;
+            }
+            .cc-platforms,
+            .cc-content-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+            .cc-platform-card,
+            .cc-content-card {
+                padding: 24px 18px;
+            }
+            .cc-platform-btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .cc-platforms,
+            .cc-content-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+            .cc-platform-card,
+            .cc-content-card {
+                padding: 24px 18px;
+            }
+            .cc-platform-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="cc-nav">
+        <div class="cc-nav-inner">
+            <a href="index.html" class="cc-nav-back">
+                <i class="fas fa-arrow-left"></i> Back to Portfolio
+            </a>
+            <span style="font-weight: 800; color: #2563eb; font-size: 1.2rem;">Content Creation</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="cc-hero">
+        <div class="container">
+            <h1>Content Creator & Educator</h1>
+            <p>
+                I'm a passionate content creator with <strong>4,000+ LinkedIn followers</strong>, teaching students, freshers, and beginners how to secure jobs in software development. I regularly post tutorials, career guidance, and tech updates.
+            </p>
+            <div class="cc-stats">
+                <div class="cc-stat">
+                    <div class="cc-stat-number">4,000+</div>
+                    <div class="cc-stat-label">LinkedIn Followers</div>
+                </div>
+                <div class="cc-stat">
+                    <div class="cc-stat-number">100+</div>
+                    <div class="cc-stat-label">Posts & Tutorials</div>
+                </div>
+                <div class="cc-stat">
+                    <div class="cc-stat-number">500+</div>
+                    <div class="cc-stat-label">Students Helped</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platforms Section -->
+    <div class="cc-platforms">
+        <div class="cc-platform-card">
+            <div class="cc-platform-icon" style="color: #ff0000;">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <h3>YouTube</h3>
+            <p>Tech tutorials, career guidance videos, and software development content for beginners.</p>
+            <a href="https://www.youtube.com/@KhanishTech" target="_blank" rel="noopener" class="cc-platform-btn" style="background: linear-gradient(135deg, #ff0000 0%, #cc0000 100%);">
+                <i class="fab fa-youtube"></i> Subscribe
+            </a>
+        </div>
+        <div class="cc-platform-card">
+            <div class="cc-platform-icon" style="color: #0077b5;">
+                <i class="fab fa-linkedin"></i>
+            </div>
+            <h3>LinkedIn</h3>
+            <p>Daily tech posts, job updates, career tips, and professional networking content.</p>
+            <a href="https://www.linkedin.com/in/khanish-erigidindla-00a327328/" target="_blank" rel="noopener" class="cc-platform-btn" style="background: linear-gradient(135deg, #0077b5 0%, #005c8a 100%);">
+                <i class="fab fa-linkedin"></i> Follow
+            </a>
+        </div>
+        <div class="cc-platform-card">
+            <div class="cc-platform-icon" style="color: #e4405f;">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <h3>Instagram</h3>
+            <p>Behind-the-scenes content, quick tech tips, and daily life as a software engineer.</p>
+            <a href="https://www.instagram.com/khanish_ram/" target="_blank" rel="noopener" class="cc-platform-btn" style="background: linear-gradient(135deg, #e4405f 0%, #c13584 100%);">
+                <i class="fab fa-instagram"></i> Follow
+            </a>
+        </div>
+    </div>
+
+    <!-- Content Categories -->
+    <div class="cc-content">
+        <h2>What I Create</h2>
+        <div class="cc-content-grid">
+            <div class="cc-content-card">
+                <i class="fas fa-code"></i>
+                <h4>Tech Tutorials</h4>
+                <p>Step-by-step tutorials on programming, web development, and software engineering concepts.</p>
+            </div>
+            <div class="cc-content-card">
+                <i class="fas fa-briefcase"></i>
+                <h4>Job Guidance</h4>
+                <p>Resume tips, interview preparation, and strategies to land your first software job.</p>
+            </div>
+            <div class="cc-content-card">
+                <i class="fas fa-rocket"></i>
+                <h4>Career Growth</h4>
+                <p>Career advice for freshers and beginners entering the tech industry.</p>
+            </div>
+            <div class="cc-content-card">
+                <i class="fas fa-newspaper"></i>
+                <h4>Tech Updates</h4>
+                <p>Latest trends, tools, and technologies shaping the software development world.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="cc-footer">
+        <p>&copy; 2026 Khanish Erigidindla. All rights reserved.</p>
+        <p><a href="index.html">Back to Portfolio</a></p>
+    </div>
+</body>
+</html>
